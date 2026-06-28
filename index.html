@@ -1704,3 +1704,902 @@
 </script>
 </body>
 </html>
+
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Operativo, POI y Desarrollo Económico</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f4fa;
+            margin: 0;
+            padding: 20px;
+            color: #1a2634;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+        }
+        h1, h2, h3 {
+            color: #0b2b4a;
+        }
+        h1 {
+            border-bottom: 4px solid #1e6f9f;
+            padding-bottom: 10px;
+        }
+        .card {
+            background: #f9fcff;
+            border-left: 6px solid #1e6f9f;
+            padding: 18px 24px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .card.success {
+            border-left-color: #27ae60;
+            background: #f0faf4;
+        }
+        .card.warning {
+            border-left-color: #e67e22;
+            background: #fefaf5;
+        }
+        .card.purple {
+            border-left-color: #8e44ad;
+            background: #f8f0fc;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+        @media (max-width: 700px) {
+            .grid-2 { grid-template-columns: 1fr; }
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: 0.95rem;
+        }
+        th {
+            background: #1a3a5a;
+            color: white;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        td {
+            padding: 10px 14px;
+            border-bottom: 1px solid #e2e9f2;
+        }
+        .badge {
+            display: inline-block;
+            background: #1e6f9f;
+            color: white;
+            font-weight: 600;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+        }
+        .badge.green { background: #27ae60; }
+        .badge.orange { background: #e67e22; }
+        .badge.purple { background: #8e44ad; }
+        .code-block {
+            background: #0d1b2a;
+            color: #e3eaf0;
+            padding: 14px 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .question {
+            background: #f2f7ff;
+            padding: 14px 20px;
+            margin: 12px 0;
+            border-radius: 10px;
+            border: 1px solid #dae3f0;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        .question .num {
+            font-weight: 700;
+            color: #1a3a5a;
+            min-width: 30px;
+        }
+        .btn-verdadero {
+            background: #27ae60;
+            border: none;
+            color: white;
+            padding: 4px 16px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 0 4px;
+            transition: 0.2s;
+        }
+        .btn-verdadero:hover { background: #1e8a4d; }
+        .btn-falso {
+            background: #e74c3c;
+            border: none;
+            color: white;
+            padding: 4px 16px;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            margin: 0 4px;
+            transition: 0.2s;
+        }
+        .btn-falso:hover { background: #c0392b; }
+        .respuesta {
+            margin-left: 12px;
+            font-weight: 600;
+        }
+        .respuesta.verde { color: #27ae60; }
+        .respuesta.rojo { color: #e74c3c; }
+        .footer-note {
+            background: #eaf2fd;
+            padding: 18px 24px;
+            border-radius: 14px;
+            margin-top: 30px;
+            border: 1px solid #c9daf5;
+        }
+        .mapa {
+            background: #ffffff;
+            border: 2px dashed #b0c7e7;
+            border-radius: 18px;
+            padding: 20px;
+            text-align: center;
+            margin: 20px 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .mapa pre {
+            text-align: left;
+            display: inline-block;
+            background: #f4f8ff;
+            padding: 16px 24px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #1a2a3a;
+            border: 1px solid #d4e0f0;
+        }
+        hr {
+            margin: 40px 0 20px;
+            border: 1px solid #dfe6ef;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>📋 Plan Operativo, POI y Desarrollo Económico</h1>
+    <p style="font-size:1.1rem; color:#2c3e50;"><strong>Resumen completo:</strong> plan operativo, POI (Plan Operativo Institucional), proceso estratégico y modelo de industrialización (Corea del Sur).</p>
+
+    <!-- ========================== -->
+    <!--  RESUMEN PLAN OPERATIVO    -->
+    <!-- ========================== -->
+    <div class="card success">
+        <h2>📌 Plan Operativo</h2>
+        <p>Documento que traduce objetivos estratégicos en <strong>acciones concretas</strong>, con responsables, plazos, recursos e indicadores.</p>
+        <table>
+            <tr><th>Elemento</th><th>Descripción</th></tr>
+            <tr><td><strong>Objetivo</strong></td><td>Qué se quiere lograr</td></tr>
+            <tr><td><strong>Actividades</strong></td><td>Acciones específicas</td></tr>
+            <tr><td><strong>Responsable</strong></td><td>Persona o equipo a cargo</td></tr>
+            <tr><td><strong>Recursos</strong></td><td>Presupuesto, personal, equipos, materiales</td></tr>
+            <tr><td><strong>Cronograma</strong></td><td>Fechas de inicio y fin</td></tr>
+            <tr><td><strong>Indicadores</strong></td><td>Cómo se mide el avance o éxito</td></tr>
+            <tr><td><strong>Riesgos</strong></td><td>Posibles obstáculos y mitigación</td></tr>
+        </table>
+        <p><strong>Ejemplo breve:</strong> Incrementar ventas en 15% → campaña digital, capacitación, seguimiento semanal.</p>
+    </div>
+
+    <!-- ========================== -->
+    <!--  POI (PLAN OPERATIVO INST.)-->
+    <!-- ========================== -->
+    <div class="card warning">
+        <h2>🏛️ POI – Plan Operativo Institucional</h2>
+        <p>Instrumento de gestión <strong>pública</strong> (y algunas organizaciones) que programa actividades para cumplir objetivos estratégicos anuales.</p>
+        <ul>
+            <li><strong>Objetivos institucionales:</strong> resultados esperados.</li>
+            <li><strong>Actividades operativas:</strong> acciones concretas.</li>
+            <li><strong>Metas físicas:</strong> cantidades o resultados.</li>
+            <li><strong>Indicadores de desempeño:</strong> medición de avance.</li>
+            <li><strong>Responsables:</strong> áreas o unidades.</li>
+            <li><strong>Cronograma:</strong> períodos de ejecución.</li>
+            <li><strong>Presupuesto:</strong> financiamiento requerido.</li>
+        </ul>
+        <p><strong>Beneficios:</strong> alinea actividades con objetivos, facilita seguimiento, optimiza recursos, mejora transparencia.</p>
+    </div>
+
+    <!-- ========================== -->
+    <!--  MAPA CONCEPTUAL           -->
+    <!-- ========================== -->
+    <div class="card purple">
+        <h2>🧠 Mapa Conceptual – Proceso Estratégico</h2>
+        <div class="mapa">
+            <pre>
+                🟢 PROCESO ESTRATÉGICO
+                          │
+   ┌──────────────────────┼──────────────────────┐
+   │                      │                      │
+1) DIAGNÓSTICO      2) FORMULACIÓN        3) IMPLEMENTACIÓN
+   (FODA)              ESTRATÉGICA            (POI)
+   │                      │                      │
+   │                      │                      │
+- Análisis          - Misión               - Ejecución de
+  interno y externo - Visión                 actividades
+- Problemas         - Objetivos            - Metas operativas
+- Fortalezas        - Estrategias          - Recursos
+- Debilidades                              - Cronograma
+- Oportunidades
+- Amenazas
+
+                          │
+                          │
+                  4) EVALUACIÓN
+                          │
+            - Control de resultados
+            - Comparación: plan vs ejecutado
+            - Acciones correctivas
+            - Mejora continua
+            </pre>
+            <p><strong>🎯 Clave:</strong> Diagnóstico → Formulación → Implementación → Evaluación</p>
+        </div>
+    </div>
+
+    <!-- ========================== -->
+    <!--  DESARROLLO ECONÓMICO      -->
+    <!-- ========================== -->
+    <hr>
+    <h2>📈 Desarrollo Económico – Plan de 5 años (modelo Corea del Sur)</h2>
+
+    <div class="grid-2">
+        <div class="card">
+            <h3>🏭 Industria Ligera (etapa inicial)</h3>
+            <p>Bienes de consumo rápido. <strong>Baja inversión</strong>, mano de obra intensiva.</p>
+            <ul>
+                <li>👟 Calzado</li>
+                <li>🌾 Agricultura</li>
+                <li>🧵 Textil / tejido</li>
+                <li>💇 Peluca / confección</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>⚙️ Industria Pesada (etapa avanzada)</h3>
+            <p>Bienes de capital. <strong>Alta inversión</strong>, tecnología avanzada.</p>
+            <ul>
+                <li>📱 Electrónica</li>
+                <li>🏗️ Siderurgia (acero)</li>
+                <li>🚗 Automotriz</li>
+                <li>🚢 Naval</li>
+                <li>🛢️ Petroquímica</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card success">
+        <h3>🇰🇷 Ejemplo: Corea del Sur</h3>
+        <p><strong>Empresas clave:</strong> Samsung (semiconductores), POSCO (siderurgia).</p>
+        <p><strong>Estrategia:</strong> Planes quinquenales, apoyo a chaebols (conglomerados), inversión en educación y tecnología, prioridad en exportaciones.</p>
+        <p><strong>Modelo:</strong> Agricultura → Industria ligera → Industria pesada → Alta tecnología (semiconductores).</p>
+    </div>
+
+    <!-- ========================== -->
+    <!--  20 PREGUNTAS V/F         -->
+    <!-- ========================== -->
+    <hr>
+    <h2>🧪 20 Preguntas Verdadero / Falso</h2>
+    <p>Haz clic en <span class="badge green">Verdadero</span> o <span class="badge" style="background:#e74c3c;">Falso</span> para comprobar tu respuesta.</p>
+
+    <div id="preguntas">
+        <!-- Las preguntas se generarán con JavaScript -->
+    </div>
+
+    <!-- ========================== -->
+    <!--  FOOTER                    -->
+    <!-- ========================== -->
+    <div class="footer-note">
+        <p style="margin:0; font-weight:600;">✅ Resumen para examen:</p>
+        <ul style="margin-top:6px;">
+            <li><strong>Plan Operativo</strong> → acciones concretas, responsables, plazos.</li>
+            <li><strong>POI</strong> → plan operativo institucional (sector público).</li>
+            <li><strong>Proceso estratégico:</strong> Diagnóstico (FODA) → Formulación (PEI) → Implementación (POI) → Evaluación.</li>
+            <li><strong>Desarrollo económico (Corea):</strong> industria ligera → pesada → alta tecnología. Clave: educación + tecnología + exportación.</li>
+        </ul>
+    </div>
+
+</div>
+
+<script>
+    (function() {
+        // Lista de 20 preguntas (verdadero/falso)
+        const preguntas = [
+            { texto: "El Plan Operativo traduce objetivos estratégicos en acciones concretas.", correcta: true },
+            { texto: "El POI es un instrumento utilizado exclusivamente por empresas privadas.", correcta: false },
+            { texto: "En un POI, las metas físicas son cantidades o resultados esperados.", correcta: true },
+            { texto: "La industria ligera produce bienes de capital como acero y automóviles.", correcta: false },
+            { texto: "Corea del Sur es un ejemplo de industrialización exitosa con planes de 5 años.", correcta: true },
+            { texto: "El FODA es una herramienta de diagnóstico que incluye Fortalezas, Oportunidades, Debilidades y Amenazas.", correcta: true },
+            { texto: "La etapa de implementación en el proceso estratégico corresponde al diagnóstico.", correcta: false },
+            { texto: "Samsung y POSCO son empresas clave en el desarrollo de Corea del Sur.", correcta: true },
+            { texto: "La industria pesada requiere baja inversión y mano de obra intensiva.", correcta: false },
+            { texto: "El POI permite alinear las actividades con los objetivos institucionales.", correcta: true },
+            { texto: "La evaluación en el proceso estratégico solo se hace al final del año.", correcta: false },
+            { texto: "El textil y el calzado son ejemplos de industria ligera.", correcta: true },
+            { texto: "Los semiconductores son parte de la industria ligera.", correcta: false },
+            { texto: "Un plan operativo incluye indicadores para medir el avance.", correcta: true },
+            { texto: "La formulación estratégica incluye la definición de misión, visión y objetivos.", correcta: true },
+            { texto: "El POI no considera el presupuesto ni los recursos.", correcta: false },
+            { texto: "La siderurgia es un ejemplo de industria pesada.", correcta: true },
+            { texto: "El modelo de Corea del Sur priorizó primero la industria pesada y luego la ligera.", correcta: false },
+            { texto: "El cronograma es un elemento opcional en un plan operativo.", correcta: false },
+            { texto: "La mejora continua es parte de la etapa de evaluación del proceso estratégico.", correcta: true }
+        ];
+
+        const contenedor = document.getElementById('preguntas');
+        let html = '';
+
+        preguntas.forEach((p, index) => {
+            const num = index + 1;
+            html += `
+                <div class="question" id="q${num}">
+                    <span class="num">${num}.</span>
+                    <span style="flex:1;">${p.texto}</span>
+                    <div>
+                        <button class="btn-verdadero" data-id="${num}" data-valor="true">Verdadero</button>
+                        <button class="btn-falso" data-id="${num}" data-valor="false">Falso</button>
+                        <span class="respuesta" id="resp${num}"></span>
+                    </div>
+                </div>
+            `;
+        });
+
+        contenedor.innerHTML = html;
+
+        // Agregar eventos a los botones
+        document.querySelectorAll('.btn-verdadero, .btn-falso').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const id = this.dataset.id;
+                const valor = this.dataset.valor === 'true';
+                const correcta = preguntas[id - 1].correcta;
+                const spanResp = document.getElementById(`resp${id}`);
+                
+                // Deshabilitar botones en esta pregunta
+                const parent = this.closest('.question');
+                parent.querySelectorAll('button').forEach(b => b.disabled = true);
+                
+                if (valor === correcta) {
+                    spanResp.textContent = '✅ Correcto';
+                    spanResp.className = 'respuesta verde';
+                } else {
+                    spanResp.textContent = '❌ Incorrecto';
+                    spanResp.className = 'respuesta rojo';
+                }
+            });
+        });
+    })();
+</script>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POI y Plan Operativo - Explicación con Diagramas Cartesianos</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f4fa;
+            margin: 0;
+            padding: 20px;
+            color: #1a2634;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+        }
+        h1, h2, h3 {
+            color: #0b2b4a;
+        }
+        h1 {
+            border-bottom: 4px solid #1e6f9f;
+            padding-bottom: 10px;
+        }
+        .card {
+            background: #f9fcff;
+            border-left: 6px solid #1e6f9f;
+            padding: 18px 24px;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+        }
+        .card.blue { border-left-color: #1e6f9f; background: #f0f7ff; }
+        .card.green { border-left-color: #27ae60; background: #f0faf4; }
+        .card.orange { border-left-color: #e67e22; background: #fefaf5; }
+        .card.purple { border-left-color: #8e44ad; background: #f8f0fc; }
+        .card.red { border-left-color: #e74c3c; background: #fdf0ef; }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+        @media (max-width: 700px) {
+            .grid-2 { grid-template-columns: 1fr; }
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0;
+            font-size: 0.95rem;
+        }
+        th {
+            background: #1a3a5a;
+            color: white;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        td {
+            padding: 10px 14px;
+            border-bottom: 1px solid #e2e9f2;
+        }
+        .badge {
+            display: inline-block;
+            background: #1e6f9f;
+            color: white;
+            font-weight: 600;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+        }
+        .badge.green { background: #27ae60; }
+        .badge.orange { background: #e67e22; }
+        .badge.purple { background: #8e44ad; }
+        .badge.red { background: #e74c3c; }
+        
+        /* Diagramas Cartesianos */
+        .cartesian-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .cartesian-box {
+            background: #ffffff;
+            border: 2px solid #d4e0f0;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            flex: 1 1 400px;
+            max-width: 500px;
+        }
+        .cartesian-box h4 {
+            margin-top: 0;
+            color: #1a3a5a;
+        }
+        .cartesian-box svg {
+            max-width: 100%;
+            height: auto;
+        }
+        .axis-label {
+            font-size: 12px;
+            font-weight: 600;
+            fill: #2c3e50;
+        }
+        .point-label {
+            font-size: 11px;
+            fill: #1a2634;
+        }
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .legend-color {
+            width: 18px;
+            height: 18px;
+            border-radius: 4px;
+        }
+        .footer-note {
+            background: #eaf2fd;
+            padding: 18px 24px;
+            border-radius: 14px;
+            margin-top: 30px;
+            border: 1px solid #c9daf5;
+        }
+        .comparison-table td:first-child {
+            font-weight: 600;
+        }
+        ul, ol {
+            line-height: 1.8;
+        }
+        .highlight-box {
+            background: #e8f0fe;
+            padding: 14px 20px;
+            border-radius: 10px;
+            border: 1px solid #c5d8f0;
+            margin: 12px 0;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>📋 ¿Qué son el POI y el Plan Operativo?</h1>
+    <p style="font-size:1.1rem; color:#2c3e50;"><strong>Explicación detallada</strong> con diagramas cartesianos para entender sus relaciones, componentes y diferencias.</p>
+
+    <!-- ====================================================== -->
+    <!--  SECCIÓN 1: QUÉ SON Y DIFERENCIAS                      -->
+    <!-- ====================================================== -->
+    <div class="card blue">
+        <h2>🔍 ¿Qué es un Plan Operativo?</h2>
+        <p>Es un documento de <strong>gestión táctica</strong> que convierte los objetivos estratégicos de una organización en <strong>acciones concretas y medibles</strong> en el corto plazo (generalmente anual o trimestral).</p>
+        <div class="grid-2">
+            <div>
+                <p><strong>Componentes clave:</strong></p>
+                <ul>
+                    <li><strong>Objetivos operativos:</strong> metas específicas y alcanzables.</li>
+                    <li><strong>Actividades:</strong> tareas concretas para lograr cada objetivo.</li>
+                    <li><strong>Cronograma:</strong> fechas de inicio y fin.</li>
+                    <li><strong>Responsables:</strong> personas o equipos asignados.</li>
+                    <li><strong>Recursos:</strong> presupuesto, materiales, personal.</li>
+                    <li><strong>Indicadores:</strong> métricas para evaluar el avance.</li>
+                </ul>
+            </div>
+            <div>
+                <p><strong>Ejemplo práctico:</strong></p>
+                <div class="highlight-box">
+                    <p><strong>Objetivo:</strong> Aumentar la satisfacción del cliente en un 20% en 6 meses.</p>
+                    <ul style="margin:4px 0;">
+                        <li>📞 Capacitar al equipo de atención al cliente (julio).</li>
+                        <li>📊 Implementar encuestas post-servicio (agosto).</li>
+                        <li>🛠️ Reducir tiempos de respuesta a < 2 min (septiembre).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card orange">
+        <h2>🏛️ ¿Qué es el POI (Plan Operativo Institucional)?</h2>
+        <p>Es un instrumento de <strong>gestión pública</strong> (y también usado en grandes organizaciones) que <strong>programa y presupuesta</strong> las actividades necesarias para cumplir los objetivos estratégicos de una entidad durante un período determinado (generalmente <strong>un año fiscal</strong>).</p>
+        <div class="grid-2">
+            <div>
+                <p><strong>Características del POI:</strong></p>
+                <ul>
+                    <li>✅ Es <strong>obligatorio</strong> en el sector público peruano (ley N° 28411).</li>
+                    <li>✅ Se alinea con el <strong>PEI</strong> (Plan Estratégico Institucional).</li>
+                    <li>✅ Incluye <strong>metas físicas</strong> (cantidades) y <strong>presupuesto</strong>.</li>
+                    <li>✅ Permite la <strong>rendición de cuentas</strong> y transparencia.</li>
+                    <li>✅ Es la base para la <strong>evaluación del desempeño</strong> institucional.</li>
+                </ul>
+            </div>
+            <div>
+                <p><strong>Componentes específicos del POI:</strong></p>
+                <table>
+                    <tr><th>Componente</th><th>Ejemplo</th></tr>
+                    <tr><td>Objetivo</td><td>Reducir la desnutrición infantil</td></tr>
+                    <tr><td>Actividad</td><td>Realizar campañas de nutrición</td></tr>
+                    <tr><td>Meta física</td><td>Atender a 5,000 niños</td></tr>
+                    <tr><td>Indicador</td><td>% de niños con peso adecuado</td></tr>
+                    <tr><td>Responsable</td><td>Dirección de Salud</td></tr>
+                    <tr><td>Presupuesto</td><td>S/ 500,000</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!--  DIFERENCIAS CLAVE                                      -->
+    <!-- ====================================================== -->
+    <div class="card purple">
+        <h2>⚖️ Diferencias clave: Plan Operativo vs POI</h2>
+        <table class="comparison-table">
+            <tr><th>Aspecto</th><th>Plan Operativo</th><th>POI (Plan Operativo Institucional)</th></tr>
+            <tr><td><strong>Ámbito</strong></td><td>Organizaciones públicas o privadas</td><td>Exclusivo del <strong>sector público</strong> (y algunas ONG)</td></tr>
+            <tr><td><strong>Obligatoriedad</strong></td><td>Voluntario (buena práctica)</td><td><strong>Obligatorio</strong> por ley en Perú</td></tr>
+            <tr><td><strong>Presupuesto</strong></td><td>Puede incluir recursos, pero no siempre</td><td><strong>Siempre incluye presupuesto</strong> asignado</td></tr>
+            <tr><td><strong>Metas</strong></td><td>Pueden ser cualitativas o cuantitativas</td><td><strong>Metas físicas</strong> (cuantitativas) obligatorias</td></tr>
+            <tr><td><strong>Vinculación</strong></td><td>Se alinea con objetivos estratégicos generales</td><td>Se alinea con el <strong>PEI</strong> y el presupuesto público</td></tr>
+            <tr><td><strong>Periodicidad</strong></td><td>Variable (trimestral, anual, por proyecto)</td><td><strong>Anual</strong> (ciclo presupuestal)</td></tr>
+        </table>
+    </div>
+
+    <!-- ====================================================== -->
+    <!--  DIAGRAMAS CARTESIANOS                                 -->
+    <!-- ====================================================== -->
+    <hr>
+    <h2>📊 Diagramas Cartesianos: Visualizando el POI y Plan Operativo</h2>
+    <p>Estos gráficos muestran las relaciones clave entre los componentes de un POI y cómo se distribuyen los recursos y actividades en el tiempo.</p>
+
+    <div class="cartesian-container">
+        <!-- DIAGRAMA 1: Relación Objetivo - Actividades -->
+        <div class="cartesian-box">
+            <h4>📌 Relación: Objetivos vs Actividades</h4>
+            <svg viewBox="0 0 420 360" xmlns="http://www.w3.org/2000/svg">
+                <!-- Ejes -->
+                <line x1="50" y1="300" x2="400" y2="300" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart)"/>
+                <line x1="50" y1="300" x2="50" y2="30" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart)"/>
+                <!-- Etiquetas ejes -->
+                <text x="180" y="340" fill="#2c3e50" font-size="14" font-weight="bold" text-anchor="middle">Número de Actividades</text>
+                <text x="20" y="180" fill="#2c3e50" font-size="14" font-weight="bold" transform="rotate(-90, 20, 180)" text-anchor="middle">Complejidad del Objetivo</text>
+                <!-- Puntos -->
+                <circle cx="100" cy="250" r="10" fill="#27ae60" />
+                <text x="70" y="220" fill="#1a3a5a" font-size="11" font-weight="600">Objetivo simple</text>
+                <text x="90" y="268" fill="#1a3a5a" font-size="10">(pocas actividades)</text>
+                
+                <circle cx="250" cy="140" r="10" fill="#e67e22" />
+                <text x="210" y="110" fill="#1a3a5a" font-size="11" font-weight="600">Objetivo complejo</text>
+                <text x="240" y="158" fill="#1a3a5a" font-size="10">(muchas actividades)</text>
+                
+                <circle cx="380" cy="70" r="10" fill="#e74c3c" />
+                <text x="330" y="40" fill="#1a3a5a" font-size="11" font-weight="600">Objetivo estratégico</text>
+                <text x="365" y="88" fill="#1a3a5a" font-size="10">(máximo detalle)</text>
+                
+                <!-- Línea de tendencia -->
+                <line x1="80" y1="270" x2="390" y2="80" stroke="#8e44ad" stroke-width="2" stroke-dasharray="6 4" opacity="0.6"/>
+                <text x="350" y="180" fill="#8e44ad" font-size="11" transform="rotate(-25, 350, 180)">Correlación positiva</text>
+                
+                <!-- Marcador de flecha -->
+                <defs>
+                    <marker id="arrow-cart" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#2c3e50" />
+                    </marker>
+                </defs>
+            </svg>
+            <div class="legend">
+                <span class="legend-item"><span class="legend-color" style="background:#27ae60;"></span> Simple</span>
+                <span class="legend-item"><span class="legend-color" style="background:#e67e22;"></span> Complejo</span>
+                <span class="legend-item"><span class="legend-color" style="background:#e74c3c;"></span> Estratégico</span>
+            </div>
+            <p style="font-size:0.85rem; color:#2c3e50; margin-top:6px;"><strong>Interpretación:</strong> A mayor complejidad del objetivo, se requieren más actividades para alcanzarlo.</p>
+        </div>
+
+        <!-- DIAGRAMA 2: POI - Distribución de Recursos vs Tiempo -->
+        <div class="cartesian-box">
+            <h4>⏳ POI: Recursos vs Tiempo</h4>
+            <svg viewBox="0 0 420 360" xmlns="http://www.w3.org/2000/svg">
+                <!-- Ejes -->
+                <line x1="50" y1="300" x2="400" y2="300" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart2)"/>
+                <line x1="50" y1="300" x2="50" y2="30" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart2)"/>
+                <!-- Etiquetas -->
+                <text x="160" y="340" fill="#2c3e50" font-size="14" font-weight="bold" text-anchor="middle">Tiempo (trimestres)</text>
+                <text x="20" y="180" fill="#2c3e50" font-size="14" font-weight="bold" transform="rotate(-90, 20, 180)" text-anchor="middle">Recursos Asignados (S/)</text>
+                
+                <!-- Barras / puntos -->
+                <!-- Q1 -->
+                <rect x="80" y="230" width="50" height="70" fill="#1e6f9f" opacity="0.7" rx="4"/>
+                <text x="105" y="320" fill="#1a3a5a" font-size="10" text-anchor="middle">Q1</text>
+                <text x="105" y="222" fill="#1e6f9f" font-size="10" text-anchor="middle">40%</text>
+                
+                <!-- Q2 -->
+                <rect x="160" y="180" width="50" height="120" fill="#27ae60" opacity="0.7" rx="4"/>
+                <text x="185" y="320" fill="#1a3a5a" font-size="10" text-anchor="middle">Q2</text>
+                <text x="185" y="172" fill="#27ae60" font-size="10" text-anchor="middle">60%</text>
+                
+                <!-- Q3 -->
+                <rect x="240" y="200" width="50" height="100" fill="#e67e22" opacity="0.7" rx="4"/>
+                <text x="265" y="320" fill="#1a3a5a" font-size="10" text-anchor="middle">Q3</text>
+                <text x="265" y="192" fill="#e67e22" font-size="10" text-anchor="middle">50%</text>
+                
+                <!-- Q4 -->
+                <rect x="320" y="250" width="50" height="50" fill="#8e44ad" opacity="0.7" rx="4"/>
+                <text x="345" y="320" fill="#1a3a5a" font-size="10" text-anchor="middle">Q4</text>
+                <text x="345" y="242" fill="#8e44ad" font-size="10" text-anchor="middle">30%</text>
+                
+                <!-- Línea de tendencia de recursos -->
+                <polyline points="105,230 185,180 265,200 345,250" stroke="#e74c3c" stroke-width="2.5" fill="none" stroke-dasharray="5 3"/>
+                <text x="250" y="160" fill="#e74c3c" font-size="10" font-weight="600">Tendencia de asignación</text>
+                
+                <defs>
+                    <marker id="arrow-cart2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#2c3e50" />
+                    </marker>
+                </defs>
+            </svg>
+            <div class="legend">
+                <span class="legend-item"><span class="legend-color" style="background:#1e6f9f;"></span> Q1</span>
+                <span class="legend-item"><span class="legend-color" style="background:#27ae60;"></span> Q2</span>
+                <span class="legend-item"><span class="legend-color" style="background:#e67e22;"></span> Q3</span>
+                <span class="legend-item"><span class="legend-color" style="background:#8e44ad;"></span> Q4</span>
+            </div>
+            <p style="font-size:0.85rem; color:#2c3e50; margin-top:6px;"><strong>Interpretación:</strong> Los recursos en un POI no son uniformes; se concentran en los trimestres con mayor actividad operativa.</p>
+        </div>
+    </div>
+
+    <div class="cartesian-container">
+        <!-- DIAGRAMA 3: Relación Metas vs Indicadores -->
+        <div class="cartesian-box">
+            <h4>🎯 Metas Físicas vs Indicadores de Desempeño</h4>
+            <svg viewBox="0 0 420 360" xmlns="http://www.w3.org/2000/svg">
+                <line x1="50" y1="300" x2="400" y2="300" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart3)"/>
+                <line x1="50" y1="300" x2="50" y2="30" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart3)"/>
+                <text x="180" y="340" fill="#2c3e50" font-size="14" font-weight="bold" text-anchor="middle">Metas Físicas (cantidad)</text>
+                <text x="20" y="180" fill="#2c3e50" font-size="14" font-weight="bold" transform="rotate(-90, 20, 180)" text-anchor="middle">Indicadores de Desempeño</text>
+                
+                <!-- Puntos con diferentes colores según relación -->
+                <circle cx="100" cy="250" r="9" fill="#27ae60" />
+                <text x="85" y="230" fill="#1a3a5a" font-size="10">Meta baja</text>
+                <text x="90" y="268" fill="#1a3a5a" font-size="10">Indicador simple</text>
+                
+                <circle cx="220" cy="160" r="9" fill="#e67e22" />
+                <text x="195" y="130" fill="#1a3a5a" font-size="10">Meta media</text>
+                <text x="210" y="178" fill="#1a3a5a" font-size="10">Indicador compuesto</text>
+                
+                <circle cx="340" cy="80" r="9" fill="#e74c3c" />
+                <text x="305" y="55" fill="#1a3a5a" font-size="10">Meta alta</text>
+                <text x="325" y="98" fill="#1a3a5a" font-size="10">Indicador estratégico</text>
+                
+                <!-- Línea de tendencia -->
+                <path d="M 80 260 Q 200 180 360 80" stroke="#8e44ad" stroke-width="2.5" fill="none" stroke-dasharray="6 4" opacity="0.6"/>
+                
+                <defs>
+                    <marker id="arrow-cart3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#2c3e50" />
+                    </marker>
+                </defs>
+            </svg>
+            <div class="legend">
+                <span class="legend-item"><span class="legend-color" style="background:#27ae60;"></span> Baja</span>
+                <span class="legend-item"><span class="legend-color" style="background:#e67e22;"></span> Media</span>
+                <span class="legend-item"><span class="legend-color" style="background:#e74c3c;"></span> Alta</span>
+            </div>
+            <p style="font-size:0.85rem; color:#2c3e50; margin-top:6px;"><strong>Interpretación:</strong> A mayores metas físicas, se requieren indicadores más sofisticados para medir el desempeño.</p>
+        </div>
+
+        <!-- DIAGRAMA 4: PEI → POI → Presupuesto -->
+        <div class="cartesian-box">
+            <h4>🔗 PEI → POI → Presupuesto (Relación Jerárquica)</h4>
+            <svg viewBox="0 0 420 360" xmlns="http://www.w3.org/2000/svg">
+                <line x1="50" y1="300" x2="400" y2="300" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart4)"/>
+                <line x1="50" y1="300" x2="50" y2="30" stroke="#2c3e50" stroke-width="2.5" marker-end="url(#arrow-cart4)"/>
+                <text x="180" y="340" fill="#2c3e50" font-size="14" font-weight="bold" text-anchor="middle">Nivel de Detalle Operativo</text>
+                <text x="20" y="180" fill="#2c3e50" font-size="14" font-weight="bold" transform="rotate(-90, 20, 180)" text-anchor="middle">Asignación Presupuestal</text>
+                
+                <!-- PEI -->
+                <circle cx="90" cy="250" r="16" fill="#1e6f9f" />
+                <text x="80" y="220" fill="#1a3a5a" font-size="11" font-weight="600">PEI</text>
+                <text x="75" y="284" fill="#1a3a5a" font-size="10">(Estratégico)</text>
+                
+                <!-- POI -->
+                <circle cx="220" cy="160" r="16" fill="#27ae60" />
+                <text x="210" y="130" fill="#1a3a5a" font-size="11" font-weight="600">POI</text>
+                <text x="205" y="194" fill="#1a3a5a" font-size="10">(Operativo)</text>
+                
+                <!-- Presupuesto -->
+                <circle cx="350" cy="80" r="16" fill="#e67e22" />
+                <text x="333" y="55" fill="#1a3a5a" font-size="11" font-weight="600">Presupuesto</text>
+                <text x="335" y="114" fill="#1a3a5a" font-size="10">(Financiero)</text>
+                
+                <!-- Flechas de conexión -->
+                <line x1="106" y1="250" x2="204" y2="160" stroke="#8e44ad" stroke-width="3" marker-end="url(#arrow-purple)"/>
+                <line x1="236" y1="160" x2="334" y2="80" stroke="#8e44ad" stroke-width="3" marker-end="url(#arrow-purple)"/>
+                
+                <text x="150" y="200" fill="#8e44ad" font-size="10" font-weight="600">→</text>
+                <text x="280" y="115" fill="#8e44ad" font-size="10" font-weight="600">→</text>
+                
+                <defs>
+                    <marker id="arrow-cart4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#2c3e50" />
+                    </marker>
+                    <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#8e44ad" />
+                    </marker>
+                </defs>
+            </svg>
+            <div class="legend">
+                <span class="legend-item"><span class="legend-color" style="background:#1e6f9f;"></span> PEI</span>
+                <span class="legend-item"><span class="legend-color" style="background:#27ae60;"></span> POI</span>
+                <span class="legend-item"><span class="legend-color" style="background:#e67e22;"></span> Presupuesto</span>
+            </div>
+            <p style="font-size:0.85rem; color:#2c3e50; margin-top:6px;"><strong>Interpretación:</strong> El PEI define el rumbo, el POI detalla las acciones y el presupuesto asigna los recursos. Es una relación jerárquica descendente.</p>
+        </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!--  PROCESO DE ELABORACIÓN DEL POI                        -->
+    <!-- ====================================================== -->
+    <hr>
+    <div class="card green">
+        <h2>📝 Proceso de Elaboración de un POI (paso a paso)</h2>
+        <ol>
+            <li><strong>Revisión del PEI:</strong> Identificar los objetivos estratégicos y sus metas.</li>
+            <li><strong>Definición de actividades:</strong> Desglosar cada objetivo en acciones operativas.</li>
+            <li><strong>Asignación de responsables:</strong> Designar áreas o unidades ejecutoras.</li>
+            <li><strong>Estimación de recursos:</strong> Calcular costos, personal y materiales necesarios.</li>
+            <li><strong>Programación temporal:</strong> Establecer cronograma trimestral o mensual.</li>
+            <li><strong>Definición de metas físicas:</strong> Establecer cantidades y resultados esperados.</li>
+            <li><strong>Selección de indicadores:</strong> Definir cómo se medirá el avance.</li>
+            <li><strong>Validación y aprobación:</strong> Revisión por la alta dirección o ente rector.</li>
+            <li><strong>Seguimiento y evaluación:</strong> Monitoreo periódico y ajustes si es necesario.</li>
+        </ol>
+    </div>
+
+    <!-- ====================================================== -->
+    <!--  EJEMPLO PRÁCTICO DE POI                               -->
+    <!-- ====================================================== -->
+    <div class="card purple">
+        <h2>🏥 Ejemplo Práctico: POI de un Hospital Público</h2>
+        <table>
+            <tr><th>Objetivo Estratégico (PEI)</th><th>Actividad (POI)</th><th>Meta Física</th><th>Indicador</th><th>Responsable</th><th>Presupuesto</th></tr>
+            <tr><td>Reducir tiempos de espera en emergencias</td><td>Implementar sistema de triage avanzado</td><td>2,500 pacientes atendidos en < 30 min</td><td>% de pacientes atendidos en < 30 min</td><td>Jefatura de Emergencias</td><td>S/ 250,000</td></tr>
+            <tr><td>Mejorar satisfacción del paciente</td><td>Capacitar al personal en atención humanizada</td><td>150 profesionales capacitados</td><td>Nivel de satisfacción (encuesta)</td><td>Oficina de Calidad</td><td>S/ 45,000</td></tr>
+            <tr><td>Optimizar uso de medicamentos</td><td>Digitalizar inventario de farmacia</td><td>100% de medicamentos registrados en sistema</td><td>% de inventario digitalizado</td><td>Farmacia</td><td>S/ 80,000</td></tr>
+        </table>
+    </div>
+
+    <!-- ====================================================== -->
+    <!--  IMPORTANCIA Y BENEFICIOS                              -->
+    <!-- ====================================================== -->
+    <div class="card blue">
+        <h2>🌟 Importancia y Beneficios del POI</h2>
+        <div class="grid-2">
+            <div>
+                <p><strong>Para la organización:</strong></p>
+                <ul>
+                    <li>✅ Alinea las operaciones con la estrategia.</li>
+                    <li>✅ Facilita la asignación eficiente de recursos.</li>
+                    <li>✅ Permite medir el desempeño institucional.</li>
+                    <li>✅ Mejora la toma de decisiones.</li>
+                </ul>
+            </div>
+            <div>
+                <p><strong>Para la ciudadanía (sector público):</strong></p>
+                <ul>
+                    <li>✅ Garantiza transparencia y rendición de cuentas.</li>
+                    <li>✅ Asegura que los recursos públicos se usen adecuadamente.</li>
+                    <li>✅ Permite evaluar el impacto de las políticas públicas.</li>
+                    <li>✅ Contribuye a la mejora continua de los servicios.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====================================================== -->
+    <!--  FOOTER                                                -->
+    <!-- ====================================================== -->
+    <div class="footer-note">
+        <p style="margin:0; font-weight:600;">📌 Resumen final:</p>
+        <ul style="margin-top:6px;">
+            <li><strong>Plan Operativo:</strong> Herramienta táctica para ejecutar acciones concretas.</li>
+            <li><strong>POI:</strong> Instrumento de gestión pública que programa, presupuesta y mide actividades anuales.</li>
+            <li><strong>Relación:</strong> PEI (estratégico) → POI (operativo) → Presupuesto (financiero).</li>
+            <li><strong>Diagramas cartesianos:</strong> Visualizan relaciones como: más actividades = mayor complejidad; recursos no son uniformes en el tiempo.</li>
+        </ul>
+    </div>
+
+</div>
+</body>
+</html>
+
+
+
